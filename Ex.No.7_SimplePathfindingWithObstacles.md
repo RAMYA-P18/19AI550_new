@@ -1,4 +1,4 @@
-<img width="994" height="978" alt="image" src="https://github.com/user-attachments/assets/7506023f-7d1f-4ee6-b676-8c8ced4cb69b" /># Ex.No: 7  Implementation of Simple Pathfinding with Obstacles
+### Ex.No: 7 Implementation of Simple Pathfinding with Obstacles
 ### DATE: 16.11.2026                                                                            
 ### REGISTER NUMBER : 212223240137
 ### AIM: 
@@ -84,6 +84,8 @@ transform.position = startPos + new Vector3(movement, 0, 0);
 
 <img width="1918" height="1078" alt="image" src="https://github.com/user-attachments/assets/fcaad363-645e-4b2c-ab0f-afd53575fafd" />
 <img width="994" height="978" alt="image" src="https://github.com/user-attachments/assets/5ce1c9d4-bf2b-443c-8ace-686d4e9135a7" />
+<img width="1918" height="1078" alt="image" src="https://github.com/user-attachments/assets/eb06cb97-2218-4d91-8ec0-6e9620f6fb9f" />
+
 
 
 
