@@ -1,5 +1,6 @@
 # Ex.No: 10  Implementation of 2D/3D game  Coin Collection
-### DATE:12-12-26                                                                      
+### DATE:12-12-26  
+### NAME ; RAMYA P
 ### REGISTER NUMBER :212223240137
 ### AIM: 
 To develop a 3D Coin Collection Game using Unity, in which the player moves around the ground and collects coins using C# scripts.
